@@ -94,7 +94,6 @@ I'm an aspiring Python Full Stack Developer based in **Eluru, Andhra Pradesh, In
 
 ## 📜 Certifications
 
-- 🏅 **SAP Certified – Back-End Developer, ABAP Cloud**
 - 🏅 **Oracle Cloud Infrastructure 2025 Certified Generative AI Professional** — Oracle
 - 🏅 **MERN Stack Internship Certification** — ExcelR
 
