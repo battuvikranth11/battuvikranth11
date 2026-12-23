@@ -65,12 +65,6 @@ I'm an aspiring Python Full Stack Developer based in **Eluru, Andhra Pradesh, In
 
 ## 🚀 Projects
 
-### 🎓 Student Management System — *Python Full Stack*
-
-- Developed a full stack application using **Python, Django, and MySQL**.
-- Implemented REST APIs to manage student information and connect the frontend with the backend.
-- Designed a simple, user-friendly interface to view, search, and manage student records.
-
 ### 🌐 Personal Portfolio Website — *Web Development*
 
 - Designed and built an interactive, responsive portfolio to showcase projects, skills, and certifications.
