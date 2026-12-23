@@ -65,6 +65,16 @@ I'm an aspiring Python Full Stack Developer based in **Eluru, Andhra Pradesh, In
 
 ## 🚀 Projects
 
+
+### 🛡️ VIGIL-88: Computer-Vision Incident Detection
+
+**Tech Stack:** Python, YOLOX, ONNX Runtime, FastAPI
+
+- Built a real-time camera monitoring pipeline using computer vision to track objects and accumulate evidence over time, ensuring incidents are not identified based on a single frame.
+- Implemented intrusion detection, person-down detection, and abandoned-object detection.
+- Maintained an audit trail for each detected incident to support monitoring, tracking, and review.
+
+
 ### 🌐 Personal Portfolio Website — *Web Development*
 
 - Designed and built an interactive, responsive portfolio to showcase projects, skills, and certifications.
