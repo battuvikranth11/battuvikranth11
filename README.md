@@ -14,7 +14,7 @@
 
 ## 👨‍💻 About Me
 
-I'm an aspiring Full Stack Developer based in **Eluru, Andhra Pradesh, India**, with hands-on experience in web development and cybersecurity. I enjoy solving problems, learning new technologies, and building useful web applications. I have a strong grip on **Data Structures and Algorithms** and a good understanding of core CS fundamentals.
+I'm an aspiring Full Stack Developer based in **Eluru, Andhra Pradesh, India**, with hands-on experience in web development. I enjoy solving problems, learning new technologies, and building useful web applications. I have a strong grip on **Data Structures and Algorithms** and a good understanding of core CS fundamentals.
 
 - 🔭 Currently building full stack projects with the **MERN stack** and **Java Spring Boot**
 - 🌱 Always learning new technologies and improving my problem-solving skills
